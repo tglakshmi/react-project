@@ -1,0 +1,13 @@
+{
+    "title" : "Apple iPhone 15 (Pink, 128 GB)",
+    "price" : 64900,
+    "image" : "iphone15.jpg",
+    "rating" : {"rate":4.6,"ratings":19560,"reviews":5602},
+    "offers" : [
+        "Bank Offer5% cashback on Flipkart Axis Bank Credit Card upto ₹4,000 per statement quarter T&C",
+        "Bank Offer5% cashback on Axis Bank Flipkart Debit Card up to ₹750  T&C",
+        "Bank OfferFlat ₹10 Instant Cashback on Paytm UPI Trxns. Min Order Value ₹500. Valid once per Paytm account T&C",
+        "No cost EMI ₹5,409/month. Standard EMI also availableView Plans",
+        "Bank Offer₹3000 Off On ICICI Bank Credit Non EMI, Credit and Debit Card EMI TransactionsT&C"
+    ]
+}
